@@ -10,7 +10,7 @@ In the log it use git bash to run.
 shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
 
 From build log:
-vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static
+vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\installed --triplet x64-windows-static
 
 
 VCPKG_ROOT need to be defined
