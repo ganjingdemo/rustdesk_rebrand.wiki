@@ -11,3 +11,16 @@ shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
 
 From build log:
 vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static
+
+
+VCPKG_ROOT need to be defined
+can refer to:
+
+`C:\Users\user\.cargo\git\checkouts\hwcodec-74796a7f8f16bbb9\8bbd05b\build.rs`
+
+`    pub fn build_ffmpeg(builder: &mut Build) {`
+
+        `ffmpeg_ffi();`
+
+        `link_vcpkg(builder, std::env::var("VCPKG_ROOT").unwrap().into());`
+
