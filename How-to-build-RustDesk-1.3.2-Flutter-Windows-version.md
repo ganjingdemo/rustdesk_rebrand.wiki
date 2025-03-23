@@ -5,4 +5,6 @@ From the GitHub build log, vcpkg should update to https://github.com/microsoft/v
 
 First run bootstrap-vcpkg.bat
 
-Then not sure if need to use git bash to run. ( Can try to use ).
+In the log it use git bash to run.
+
+shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
