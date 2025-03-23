@@ -14,6 +14,7 @@ vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --
 
 
 VCPKG_ROOT need to be defined
+
 can refer to:
 
 `C:\Users\user\.cargo\git\checkouts\hwcodec-74796a7f8f16bbb9\8bbd05b\build.rs`
