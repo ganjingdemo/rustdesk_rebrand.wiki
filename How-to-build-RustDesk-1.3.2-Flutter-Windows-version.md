@@ -18,9 +18,9 @@ can refer to:
 
 `C:\Users\user\.cargo\git\checkouts\hwcodec-74796a7f8f16bbb9\8bbd05b\build.rs`
 
-`    pub fn build_ffmpeg(builder: &mut Build) {`
+    pub fn build_ffmpeg(builder: &mut Build) {
 
-        `ffmpeg_ffi();`
+        ffmpeg_ffi();
 
-        `link_vcpkg(builder, std::env::var("VCPKG_ROOT").unwrap().into());`
+        link_vcpkg(builder, std::env::var("VCPKG_ROOT").unwrap().into());
 
